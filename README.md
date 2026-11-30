@@ -51,7 +51,8 @@ Urban green spaces mitigate Urban Heat Islands (UHIs) through evapotranspiration
 
 ```text
 Climate-Drivers-and-Vegetation-Induced-Cooling/
-├── GeneralizedAdditiveModel.ipynb   # 10 m LST downscaling, Delta-LST & Contribution Index (CI) calculation
+├── downscaling.js          # Downscaling algorithm
+├── GeneralizedAdditiveModel.ipynb   # Delta-LST & Contribution Index (CI) calculation, Explainability
 ├── DeMartonneIndex.ipynb   # De Martonne Aridity Index, Random Forest & GAM climate driver analysis
 ├── LICENSE                            # Apache License 2.0
 └── README.md
